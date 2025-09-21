@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>B Method Pilates • Woodbury, MN</title>
+  <meta name="description" content="Personalized reformer-based Pilates in Woodbury, MN. Privates, duets, and small-group sessions. Form-first coaching for strength, mobility, and longevity." />
+
+  <!-- Tailwind (Play CDN: perfect for a single-file site) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // optional: small Tailwind theme tweaks
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              black: '#000000',
+              gray: '#c2c2c2',
+              gold: '#dcad64'
+            }
+          },
+          boxShadow: {
+            card: '0 10px 30px -10px rgba(0,0,0,0.15)'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html,body { scroll-behavior: smooth; }
+    .container { max-width: 1100px; }
+    .glass { background: rgba(255,255,255,0.8); backdrop-filter: blur(10px); }
+    .card { border: 1px solid rgba(0,0,0,0.08); box-shadow: var(--tw-shadow,0 0 #0000), 0 10px 30px -10px rgba(0,0,0,.12); }
+  </style>
+</head>
+<body class="text-neutral-900 antialiased">
+
+  <!-- NAV -->
+  <header class="fixed top-0 inset-x-0 z-50 glass border-b border-neutral-200">
+    <div class="container mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-2">
+        <div class="h-8 w-8 rounded-full bg-black text-white grid place-items-center text-xs font-semibold">B</div>
+        <span class="font-semibold tracking-wide">B Method Pilates</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#about" class="hover:text-black/80">About</a>
+        <a href="#offerings" class="hover:text-black/80">Offerings</a>
+        <a href="#schedule" class="hover:text-black/80">Schedule</a>
+        <a href="#prenatal" class="hover:text-black/80">Pre/Postnatal</a>
+        <a href="#faq" class="hover:text-black/80">FAQ</a>
+        <a href="#contact" class="hover:text-black/80">Contact</a>
+        <a href="#booking" class="ml-2 inline-flex items-center justify-center px-4 py-2 rounded-2xl bg-black text-white">Book Now</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden p-2" aria-label="Open menu">
+        <div class="space-y-1">
+          <span class="block h-0.5 w-6 bg-black"></span>
+          <span class="block h-0.5 w-6 bg-black"></span>
+          <span class="block h-0.5 w-6 bg-black"></span>
+        </div>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-neutral-200 bg-white">
+      <div class="container mx-auto px-4 py-3 grid gap-2 text-sm">
+        <a href="#about" class="py-2">About</a>
+        <a href="#offerings" class="py-2">Offerings</a>
+        <a href="#schedule" class="py-2">Schedule</a>
+        <a href="#prenatal" class="py-2">Pre/Postnatal</a>
+        <a href="#faq" class="py-2">FAQ</a>
+        <a href="#contact" class="py-2">Contact</a>
+        <a href="#booking" class="py-2 inline-flex items-center justify-center px-4 py-2 rounded-2xl bg-black text-white">Book Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="relative pt-28 pb-16 md:pt-32 md:pb-24 bg-gradient-to-b from-white to-neutral-50">
+    <div class="absolute inset-0 -z-10 [background:radial-gradient(600px_circle_at_20%_10%,rgba(0,0,0,0.06),transparent_40%),radial-gradient(500px_circle_at_80%_20%,rgba(0,0,0,0.08),transparent_35%)]"></div>
+    <div class="container mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <span class="inline-flex items-center gap-2 text-xs uppercase tracking-wider text-neutral-600">Woodbury, MN • Contemporary Pilates</span>
+        <h1 class="mt-3 text-4xl md:text-6xl font-semibold leading-tight">Strong. Aligned. <span class="text-neutral-500">B Method.</span></h1>
+        <p class="mt-4 text-neutral-700 max-w-prose">Personalized reformer-based training that blends precise technique with athletic flow. Private, duet, and small-group sessions designed to move better — in and out of the studio.</p>
+        <div class="mt-6 flex flex-col sm:flex-row gap-3">
+          <a href="#booking" class="inline-flex items-center justify-center px-5 py-3 rounded-2xl bg-black text-white text-base">Book a Session</a>
+          <a href="#offerings" class="inline-flex items-center justify-center px-5 py-3 rounded-2xl border border-black text-black text-base">See Offerings →</a>
+        </div>
+        <ul class="mt-6 text-sm text-neutral-600 grid gap-1">
+          <li>✓ Form-first coaching</li>
+          <li>✓ Beginner-friendly progressions</li>
+          <li>✓ Strength, mobility, and longevity</li>
+        </ul>
+      </div>
+      <div class="relative">
+        <div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-card border border-neutral-200 bg-white">
+          <div class="h-full w-full grid grid-cols-2 gap-2 p-2">
+            <div class="rounded-2xl bg-neutral-100 grid place-items-center text-sm font-medium">Control</div>
+            <div class="rounded-2xl bg-neutral-100 grid place-items-center text-sm font-medium">Breathe</div>
+            <div class="rounded-2xl bg-neutral-100 grid place-items-center text-sm font-medium">Align</div>
+            <div class="rounded-2xl bg-neutral-100 grid place-items-center text-sm font-medium">Flow</div>
+          </div>
+        </div>
+        <div class="absolute -bottom-4 -right-4 bg-black text-white rounded-2xl px-4 py-2 shadow-lg text-sm">First-timer friendly</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-16 md:py-24 bg-white">
+    <div class="container mx-auto px-4 grid md:grid-cols-3 gap-8">
+      <div class="md:col-span-2">
+        <h2 class="text-3xl md:text-4xl font-semibold">Hi, I'm Brianna — your form-obsessed hype coach</h2>
+        <p class="mt-4 text-neutral-700">After 18 years leading in corporate HR, I built B Method Pilates to help people feel capable, calm, and strong. Sessions are intentional, upbeat, and customized to your body — so you leave taller and empowered.</p>
+        <div class="mt-6 grid sm:grid-cols-3 gap-4">
+          <div class="card rounded-2xl p-4">
+            <div class="font-semibold text-base">Personalized</div>
+            <p class="text-sm text-neutral-600 mt-1">Programming aligned to your goals</p>
+          </div>
+          <div class="card rounded-2xl p-4">
+            <div class="font-semibold text-base">Progressive</div>
+            <p class="text-sm text-neutral-600 mt-1">Smart sequences with clear milestones</p>
+          </div>
+          <div class="card rounded-2xl p-4">
+            <div class="font-semibold text-base">Flexible</div>
+            <p class="text-sm text-neutral-600 mt-1">Privates, duets, and small groups</p>
+          </div>
+        </div>
+      </div>
+      <div class="md:col-span-1">
+        <div class="card rounded-2xl">
+          <div class="p-4">
+            <h3 class="text-xl font-semibold">Studio Info</h3>
+          </div>
+          <div class="p-4 pt-0 text-sm text-neutral-700 grid gap-2">
+            <div>📍 Woodbury, MN (exact address shared upon booking)</div>
+            <div>✉️ hello@bmethodpilates.com</div>
+            <div>📞 (555) 555-5555</div>
+            <a href="#booking" class="mt-2 inline-flex items-center justify-center px-4 py-2 w-full rounded-2xl bg-black text-white">Book Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFERINGS -->
+  <section id="offerings" class="py-16 md:py-24 bg-neutral-50">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-semibold">Offerings & Pricing</h2>
+      <p class="mt-2 text-neutral-700">Transparent pricing; tax not included. Class packs and memberships available.</p>
+      <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="card rounded-2xl p-4">
+          <div class="text-xl font-semibold">Private Session</div>
+          <div class="text-lg font-medium mt-1">$85–$120</div>
+          <p class="text-sm text-neutral-600 mt-1">1:1 coaching on the Reformer; tailored to you.</p>
+        </div>
+        <div class="card rounded-2xl p-4">
+          <div class="text-xl font-semibold">Duet Session</div>
+          <div class="text-lg font-medium mt-1">$60–$80 / person</div>
+          <p class="text-sm text-neutral-600 mt-1">Train with a friend; focused attention for two.</p>
+        </div>
+        <div class="card rounded-2xl p-4">
+          <div class="text-xl font-semibold">Small-Group (3–4)</div>
+          <div class="text-lg font-medium mt-1">$35–$45</div>
+          <p class="text-sm text-neutral-600 mt-1">Form-first flows; progressions for all levels.</p>
+        </div>
+        <div class="card rounded-2xl p-4">
+          <div class="text-xl font-semibold">Intro Pack (3 privates)</div>
+          <div class="text-lg font-medium mt-1">$225</div>
+          <p class="text-sm text-neutral-600 mt-1">Assessment + fundamentals + flow.</p>
+        </div>
+      </div>
+
+      <!-- Booking block -->
+      <div id="booking" class="mt-10 card rounded-2xl">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Book a Session</h3>
+        </div>
+        <div class="p-4 pt-0 grid md:grid-cols-2 gap-6">
+          <div class="text-sm text-neutral-700">
+            <p>Secure your spot with a <strong>credit card on file</strong>. Please review studio policies below.</p>
+            <ul class="mt-3 list-disc list-inside space-y-1">
+              <li><strong>24-hour</strong> cancellation window for reschedules/refunds.</li>
+              <li>Late cancels/no-shows may forfeit the session.</li>
+              <li>Arrive 5 minutes early to set up and center.</li>
+            </ul>
+          </div>
+          <form class="grid gap-3">
+            <input class="h-10 rounded-xl border border-neutral-300 px-3" placeholder="Name" />
+            <input class="h-10 rounded-xl border border-neutral-300 px-3" placeholder="Email" />
+            <input class="h-10 rounded-xl border border-neutral-300 px-3" placeholder="Preferred date / time" />
+            <textarea class="min-h-[90px] rounded-xl border border-neutral-300 px-3 py-2" placeholder="Tell me about your goals, experience, and any injuries…"></textarea>
+            <button type="button" class="rounded-2xl bg-black text-white px-4 py-2">Request Booking</button>
+            <p class="text-xs text-neutral-500">Demo only — swap this for your Calendly/GlossGenius link or embed.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- PRE/POSTNATAL -->
+<section id="prenatal" class="py-16 md:py-24 bg-white">
+  <div class="container mx-auto px-4">
+    <h2 class="text-3xl md:text-4xl font-semibold">Pre + Postnatal Pilates</h2>
+    <p class="mt-3 text-neutral-700 max-w-prose">
+      Thoughtful, trimester-aware programming that supports you through pregnancy and into postpartum recovery. We focus on safe movement,
+      breath, and core strategy so you feel strong, steady, and connected to your body.
+    </p>
+
+<!-- Two-image feature row -->
+<div class="mt-8 flex justify-center gap-6">
+  <img src="images/pre-post-natal-1.jpg"
+       alt="Prenatal Pilates — gentle supported stretch"
+       class="w-1/2 max-w-sm rounded-2xl shadow-lg object-cover">
+  <img src="images/pre-post-natal-2.jpg"
+       alt="Prenatal Pilates — standing side stretch"
+       class="w-1/2 max-w-sm rounded-2xl shadow-lg object-cover">
+</div>
+
+
+    <!-- Key pillars -->
+    <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <div class="card rounded-2xl p-4">
+        <div class="text-base font-semibold">Safety-First, Evidence-Informed</div>
+        <p class="text-sm text-neutral-700 mt-1">
+          Modifications for each trimester; avoid supine strain, valsalva, and excessive intra-abdominal pressure. We stay within your
+          OB/midwife guidelines and how <em>you</em> feel that day.
+        </p>
+      </div>
+      <div class="card rounded-2xl p-4">
+        <div class="text-base font-semibold">Core &amp; Pelvic Floor Smart</div>
+        <p class="text-sm text-neutral-700 mt-1">
+          Breath-led core work, rib-cage mobility, and pelvic floor coordination (relax + engage). Pressure-management to reduce risk of
+          diastasis and prolapse symptoms.
+        </p>
+      </div>
+      <div class="card rounded-2xl p-4">
+        <div class="text-base font-semibold">Build Capacity, Not Stress</div>
+        <p class="text-sm text-neutral-700 mt-1">
+          Strengthen glutes, upper back, and hips for posture and carry tasks. Gentle balance and mobility keep you comfortable as your body changes.
+        </p>
+      </div>
+    </div>
+
+    <!-- What a session can include -->
+    <div class="mt-10 grid md:grid-cols-2 gap-6">
+      <div class="card rounded-2xl p-4">
+        <div class="text-lg font-semibold">Session Flow Examples</div>
+        <ul class="mt-2 space-y-2 text-sm text-neutral-700 list-disc list-inside">
+          <li>Breath + rib mobility, neutral alignment setup</li>
+          <li>Supported footwork variations (box/props as needed)</li>
+          <li>Glute + upper-back strengthening (safe ranges)</li>
+          <li>Core strategy: gentle transverse engagement with exhale</li>
+          <li>Hip/shoulder mobility and decompressing stretches</li>
+        </ul>
+      </div>
+      <div class="card rounded-2xl p-4">
+        <div class="text-lg font-semibold">Common Modifications</div>
+        <ul class="mt-2 space-y-2 text-sm text-neutral-700 list-disc list-inside">
+          <li>Upright or side-lying options instead of long supine work</li>
+          <li>Box elevation for angle changes and comfort</li>
+          <li>Open-chain core (no forced “crunching”) with breath cues</li>
+          <li>Reduced spring loads to prevent bearing down</li>
+          <li>Plank variations on box/wall; avoid held breath</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Note + CTA -->
+    <div class="mt-8 card rounded-2xl p-4">
+      <p class="text-sm text-neutral-700">
+        <strong>Medical note:</strong> Please obtain clearance from your OB/midwife/physician before beginning or resuming exercise.
+        I’ll collaborate with your provider’s guidance and tailor sessions to your energy level each visit.
+      </p>
+      <div class="mt-4 flex flex-col sm:flex-row gap-3">
+        <a href="#booking" class="inline-flex items-center justify-center px-4 py-2 rounded-2xl bg-black text-white">Book a Pre/Postnatal Session</a>
+        <a href="#contact" class="inline-flex items-center justify-center px-4 py-2 rounded-2xl border border-black text-black">Questions? Message me →</a>
+      </div>
+    </div>
+
+   <!-- Image gallery -->
+<div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+  <img src="./images/pre-post-natal-3.jpg" alt="Prenatal Pilates warrior pose on reformer" class="w-full rounded-2xl shadow-lg object-cover">
+  <img src="./images/pre-post-natal-4.jpg" alt="Prenatal Pilates side plank variation" class="w-full rounded-2xl shadow-lg object-cover">
+  <img src="./images/pre-post-natal-5.jpg" alt="Prenatal Pilates seated pose on reformer" class="w-full rounded-2xl shadow-lg object-cover">
+</div>
+</section>
+
+  <!-- SCHEDULE -->
+  <section id="schedule" class="py-16 md:py-24 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-semibold">Schedule & Workshops</h2>
+      <p class="mt-2 text-neutral-700">Small groups keep coaching personal. Privates/duets available upon request.</p>
+      <div class="mt-8 grid md:grid-cols-3 gap-4">
+        <div class="card rounded-2xl p-4">
+          <div class="text-base font-semibold">Mon & Wed</div>
+          <div class="text-sm text-neutral-700 mt-1">Reformer Foundations (3–4)</div>
+          <div class="text-neutral-600 text-sm">6:30 AM • Woodbury Studio</div>
+        </div>
+        <div class="card rounded-2xl p-4">
+          <div class="text-base font-semibold">Tue & Thu</div>
+          <div class="text-sm text-neutral-700 mt-1">Athletic Reformer (3–4)</div>
+          <div class="text-neutral-600 text-sm">5:30 PM • Woodbury Studio</div>
+        </div>
+        <div class="card rounded-2xl p-4">
+          <div class="text-base font-semibold">Sat</div>
+          <div class="text-sm text-neutral-700 mt-1">Strength + Stretch (3–4)</div>
+          <div class="text-neutral-600 text-sm">9:00 AM • Woodbury Studio</div>
+        </div>
+      </div>
+      <div class="mt-6">
+        <a href="#booking" class="inline-flex items-center justify-center px-4 py-2 rounded-2xl bg-black text-white">Reserve a Spot</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-16 md:py-24 bg-neutral-50">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-semibold">FAQ</h2>
+      <div class="mt-6 grid md:grid-cols-2 gap-4">
+        <div class="card rounded-2xl p-4">
+          <div class="text-lg font-semibold">Do I need Pilates experience?</div>
+          <p class="text-neutral-700 mt-1 text-sm">No. I’ll meet you where you are and build from the fundamentals.</p>
+        </div>
+        <div class="card rounded-2xl p-4">
+          <div class="text-lg font-semibold">What should I wear?</div>
+          <p class="text-neutral-700 mt-1 text-sm">Grip socks recommended; fitted, comfortable clothing you can move in.</p>
+        </div>
+        <div class="card rounded-2xl p-4">
+          <div class="text-lg font-semibold">Can I do Pilates with back/neck pain?</div>
+          <p class="text-neutral-700 mt-1 text-sm">Often yes — with physician clearance. Sessions emphasize alignment and core support.</p>
+        </div>
+        <div class="card rounded-2xl p-4">
+          <div class="text-lg font-semibold">What’s your cancellation policy?</div>
+          <p class="text-neutral-700 mt-1 text-sm">Please cancel or reschedule 24+ hours in advance to avoid forfeiting the session.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-16 md:py-24 bg-white">
+    <div class="container mx-auto px-4 grid md:grid-cols-2 gap-10 items-start">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-semibold">Get in touch</h2>
+        <p class="mt-2 text-neutral-700">Questions, injuries/clearance, or private bookings — I’ve got you.</p>
+        <div class="mt-6 grid gap-3 text-sm text-neutral-700">
+          <div>✉️ hello@bmethodpilates.com</div>
+          <div>📞 (555) 555-5555</div>
+          <div>📍 Woodbury, MN</div>
+          <div>IG: @bmethodpilates</div>
+        </div>
+      </div>
+      <div class="card rounded-2xl p-4">
+        <div class="text-xl font-semibold">Send a message</div>
+        <form class="grid gap-3 mt-3">
+          <input class="h-10 rounded-xl border border-neutral-300 px-3" placeholder="Name" />
+          <input class="h-10 rounded-xl border border-neutral-300 px-3" placeholder="Email" />
+          <textarea class="min-h-[90px] rounded-xl border border-neutral-300 px-3 py-2" placeholder="How can I help?"></textarea>
+          <button type="button" class="rounded-2xl bg-black text-white px-4 py-2">Send</button>
+          <p class="text-xs text-neutral-500">Demo only — connect this to an email/CRM later.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-neutral-200 py-10 bg-white">
+    <div class="container mx-auto px-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div class="text-sm text-neutral-600">© <span id="year"></span> B Method Pilates • All rights reserved.</div>
+      <div class="flex items-center gap-3 text-sm">
+        <a href="#offerings" class="underline underline-offset-4">Offerings</a>
+        <a href="#schedule" class="underline underline-offset-4">Schedule</a>
+        <a href="#contact" class="underline underline-offset-4">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // simple mobile menu toggle
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    btn?.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+    // year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
